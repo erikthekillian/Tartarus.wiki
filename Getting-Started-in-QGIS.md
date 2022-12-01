@@ -1,0 +1,1 @@
+First, you will need to download QGIS from [https://www.qgis.org/en/site/](https://www.qgis.org/en/site/) 
