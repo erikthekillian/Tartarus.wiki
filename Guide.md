@@ -29,6 +29,59 @@ Select a threshold value. Values above the threshold will be labeled plants whil
 1. Low threshold -> some shadows or soil will be called “plants.”
 2. High threshold -> some plants will be removed as “soil or shadow.”
 
+### 5. PLantsOnly_variable
+a.	Enter your input image and the threshold value you decided on in the previous step. This tool will remove all the pixels considered “Soil or Shadow.”
+b.	To make this layer look “normal,” go to Symbology under Layer Properties and change Contrast Enhancement to “No Enhancement.”
+c.	De-select your input image to get rid of the background to view only the plants. 
+d.	PlantsOnly_MaskBase
+        i. Use this for each consecutive flight of the same field. 
+        ii. After georeferencing the fields so they are aligned, run this model so that we measure the same locations on both dates.
+
+### 6. Raster Calculator
+     a. Input index.
+          i. EGI = (2*Green) – (Red + Blue)
+     b. Perform this on the PlantsOnly file. 
+
+### 7. Create Grid
+
+     a. Line
+     b. Create a line grid, then move the lines around to accurately cover each plot
+
+### 8. Polygonize
+     a. Don't include field from the grid
+     b. Turns grid from lines into polygons. From here move vertices as required.
+
+
+***
+
+_##Optional: Create in-set polygons to subsample plots_
+_### 1. _Centroids Tool
+        a. Using the polygon grid as a reference layer, we create centroid points in each polygon. These will be used as reference points to create in-set polygons. 
+
+_### 2. Rectangles, Ovals, Diamonds Tool
+        a. Using the centroids as a reference layer, we create a polygon around each point. The size and shape can be defined using the dialog options. 
+
+***
+
+###9. Zonal Statistics
+     a. The zonal statistics tools will individually measure each polygon in the grid, sampling every pixel in each polygon.
+     b. If you created in-set polygons in the previous optional step, use these polygons as your reference layer. 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
