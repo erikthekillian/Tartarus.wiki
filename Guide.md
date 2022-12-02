@@ -24,9 +24,10 @@ The output shows the greenness values of pixels across the whole image. We only 
 
 Picture of histogram
 
-Select a threshold value. Values above threshold will be labeled plants while below will be considered shadows and soil. The strictness of this threshold will define what are plants. Default threshold is 40. 
-i.	Low threshold -> some shadows or soil will be called “plants.”
-ii.	High threshold -> some plants will be removed as “soil or shadow.”
+Select a threshold value. Values above the threshold will be labeled plants while below will be considered shadows and soil. The strictness of this threshold will define what are plants. The default threshold is 40.
+ 
+1. Low threshold -> some shadows or soil will be called “plants.”
+2. High threshold -> some plants will be removed as “soil or shadow.”
 
 
 
