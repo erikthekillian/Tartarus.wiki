@@ -56,10 +56,10 @@ d.	PlantsOnly_MaskBase
 
 ### _Optional: Create in-set polygons to subsample plots_
 
-### _a. Centroids Tool_
+#### _a. Centroids Tool_
         Using the polygon grid as a reference layer, we create centroid points in each polygon. These will be used as reference points to create in-set polygons. 
 
-### _b. Rectangles, Ovals, Diamonds Tool_
+#### _b. Rectangles, Ovals, Diamonds Tool_
         Using the centroids as a reference layer, we create a polygon around each point. The size and shape can be defined using the dialog options. 
 
 ***
