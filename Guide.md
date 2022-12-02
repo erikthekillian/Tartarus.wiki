@@ -54,16 +54,17 @@ d.	PlantsOnly_MaskBase
 
 ***
 
-##Optional: Create in-set polygons to subsample plots_
-### 1. _Centroids Tool
-        a. Using the polygon grid as a reference layer, we create centroid points in each polygon. These will be used as reference points to create in-set polygons. 
+### _Optional: Create in-set polygons to subsample plots_
 
-### 2. Rectangles, Ovals, Diamonds Tool
-        a. Using the centroids as a reference layer, we create a polygon around each point. The size and shape can be defined using the dialog options. 
+### _a. Centroids Tool_
+        Using the polygon grid as a reference layer, we create centroid points in each polygon. These will be used as reference points to create in-set polygons. 
+
+### _b. Rectangles, Ovals, Diamonds Tool_
+        Using the centroids as a reference layer, we create a polygon around each point. The size and shape can be defined using the dialog options. 
 
 ***
 
-###9. Zonal Statistics
+### 9. Zonal Statistics
      a. The zonal statistics tools will individually measure each polygon in the grid, sampling every pixel in each polygon.
      b. If you created in-set polygons in the previous optional step, use these polygons as your reference layer. 
 
